@@ -1,0 +1,102 @@
+{
+  "apps": [
+    {
+      "id": 1,
+      "name": "آنتی هک - ضد هک",
+      "description": "اگر نگران هک شدن گوشی یا حساب‌های کاربری خود هستید، این برنامه برای شماست.",
+      "image": "https://myket.ir/app-icon/61330b6c-2788-4e32-b33a-8266eca5650c.png",
+      "url": "https://myket.ir/app/com.ainthack.abbastech"
+    },
+    {
+      "id": 2,
+      "name": "چت جی پی تی بدون ارور",
+      "description": "اگر با خطاهای نصب، مشکلات گوگل پلی یا... مواجه هستید، این برنامه برای شماست.",
+      "image": "https://myket.ir/app-icon/42de6916-8280-46c1-839e-d2c10e240f21.png",
+      "url": "https://myket.ir/app/com.abbastech.gptnoerror"
+    },
+    {
+      "id": 3,
+      "name": "آموزش ردیابی موبایل روی نقشه",
+      "description": "موقعیت‌یابی، ردیابی با سیم‌کارت، تلگرام، واتساپ، اینستاگرام، آیفون و حالت آفلاین و بدون اینترنت.",
+      "image": "https://myket.ir/app-icon/984abc5e-c209-47fe-a82b-a3d9bdec3fec.png",
+      "url": "https://myket.ir/app/com.abbastech.phonetracking"
+    },
+    {
+      "id": 4,
+      "name": "آموزش ترموکس پیشرفته",
+      "description": "آموزش کامل ترموکس، ترمینال، دستورات و...",
+      "image": "https://myket.ir/app-icon/8035f618-7f6b-45c8-b461-9a5da84a3e9c.png",
+      "url": "https://myket.ir/app/com.termux.abbastech"
+    },
+    {
+      "id": 5,
+      "name": "پزشک گوشی | تست و عیب یابی",
+      "description": "آمار عملکرد سخت‌افزار، تست کامل سخت‌افزار، کارشناسی دست‌دوم و بهینه‌ساز سیستم.",
+      "image": "https://myket.ir/app-icon/35851461-12c3-4837-9b48-2e700305c240.png",
+      "url": "https://myket.ir/app/com.abbas.drmobile"
+    },
+    {
+      "id": 6,
+      "name": "23 هوش مصنوعی یکجا",
+      "description": "برترین هوش مصنوعی‌های دنیا برای هر کاری رو یکجا براتون جمع کردیم.",
+      "image": "https://myket.ir/app-icon/7cc342e4-3666-4425-b663-9f1fb09d9e15.png",
+      "url": "https://myket.ir/app/com.abbas.toolaiai"
+    },
+    {
+      "id": 7,
+      "name": "جمنای بدون ارور",
+      "description": "اگر با خطاهای نصب، مشکلات گوگل پلی یا... مواجه هستید، این برنامه برای شماست.",
+      "image": "https://myket.ir/app-icon/1f3a6878-b2d5-4939-9d79-9ee97e4201e3.png",
+      "url": "https://myket.ir/app/com.abbastech.gemini"
+    },
+    {
+      "id": 8,
+      "name": "امنیت و آنتی ویروس هوشمند",
+      "description": "یک برنامه عالی برای پیدا کردن برنامه‌های مخرب و جاسوس‌ها.",
+      "image": "https://myket.ir/app-icon/7df86006-49e0-4e07-ab32-02a37116fa6b.png",
+      "url": "https://myket.ir/app/com.abbas.viv"
+    },
+    {
+      "id": 9,
+      "name": "جعبه ابزار هوشمند",
+      "description": "مجموعه‌ای کاربردی از ابزارهای ضروری و پرکاربرد برای گوشی اندرویدی 📱",
+      "image": "https://myket.ir/app-icon/0768ceaa-1359-4f2d-9c40-c821333bd249.png",
+      "url": "https://myket.ir/app/com.abbas.smarttoolbox"
+    },
+    {
+      "id": 10,
+      "name": "آموزش ردیابی گوشی",
+      "description": "ردیابی از طریق نقشه، سیم‌کارت، گوشی آیفون، بدون نصب برنامه و تشخیص شنود گوشی.",
+      "image": "https://myket.ir/app-icon/ae2dcfff-2b35-47db-ad81-9b71e77665b0.png",
+      "url": "https://myket.ir/app/com.phonetrack.abbastech"
+    },
+    {
+      "id": 11,
+      "name": "آنتی هک و ضد هک قوی",
+      "description": "آموزش جلوگیری از هک شدن گوشی اندروید، امنیت تلگرام، اینستاگرام و روبیکا و...",
+      "image": "https://myket.ir/app-icon/3d35cd50-823f-45c1-b678-1be66bd56225.png",
+      "url": "https://myket.ir/app/com.ainthack.tech"
+    },
+    {
+      "id": 12,
+      "name": "آموزش چت جی پی تی",
+      "description": "آموزش کامل ChatGPT؛ راهنمای جامع استفاده از چت جی‌پی‌تی از سطح مبتدی تا حرفه‌ای.",
+      "image": "https://myket.ir/app-icon/83d50870-5b22-4973-8a92-fde88c6f87a5.png",
+      "url": "https://myket.ir/app/com.abbas.chtgp"
+    },
+    {
+      "id": 13,
+      "name": "اسکنر حافظه",
+      "description": "اسکن حافظه گوشی برای شناسایی و مدیریت دقیق حافظه، فایل‌های تکراری و ویروس.",
+      "image": "https://myket.ir/app-icon/0b28c668-5354-4c8f-a784-fb2bc3774c22.png",
+      "url": "https://myket.ir/app/com.abbas.memoryscanner"
+    },
+    {
+      "id": 14,
+      "name": "پرامپتکده | 100 پرامپت آماده",
+      "description": "مثل یک متخصص با هوش مصنوعی حرف بزنید و بهترین خروجی را بگیرید!",
+      "image": "https://myket.ir/app-icon/6886512e-6889-4c1e-9e6a-f67d65c55714.png",
+      "url": "https://myket.ir/app/com.abbas.promptkadeh"
+    }
+  ]
+}
