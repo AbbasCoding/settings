@@ -13,6 +13,13 @@
       "description": "اگر با خطاهای نصب، مشکلات گوگل پلی یا... مواجه هستید، این برنامه برای شماست.",
       "image": "https://myket.ir/app-icon/42de6916-8280-46c1-839e-d2c10e240f21.png",
       "url": "https://myket.ir/app/com.abbastech.gptnoerror"
+    },
+    {
+      "id": 1,
+      "name": "آموزش ردیابی موبایل درنقشه",
+      "description": "‏‏‏با یادگیری ترفندها، امنیت دستگاه خود را به بالاترین سطح برسانید.",
+      "image": "https://s.cafebazaar.ir/images/icons/com.abbastech.phonetracking-768b9299-01d1-43cf-b735-d89ae35eb2ae_128x128.png",
+      "url": "https://cafebazaar.ir/app/com.abbastech.phonetracking"
     }
   ]
 }
