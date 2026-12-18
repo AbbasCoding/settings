@@ -1,7 +1,7 @@
 {
   "apps": [
     {
-      "id": 3,
+      "id": 1,
       "name": "آنتی هک - ضد هک",
       "description": "اگر نگران هک شدن گوشی یا حساب‌های کاربری خود هستید، این برنامه برای شماست.",
       "image": "https://myket.ir/app-icon/61330b6c-2788-4e32-b33a-8266eca5650c.png",
@@ -15,11 +15,18 @@
       "url": "https://myket.ir/app/com.abbastech.gptnoerror"
     },
     {
-      "id": 1,
+      "id": 3,
       "name": "آموزش ردیابی موبایل درنقشه",
-      "description": "‏‏‏با یادگیری ترفندها، امنیت دستگاه خود را به بالاترین سطح برسانید.‏‏‏با یادگیری ترفندها، امنیت دستگاه خود را به بالاترین سطح برسانید‏‏‏با یادگیری ترفندها، امنیت دستگاه خود را به بالاترین سطح برسانید",
+      "description": "‏‏‏با یادگیری ترفندها، امنیت دستگاه خود را به بالاترین سطح برسانید",
       "image": "https://s.cafebazaar.ir/images/icons/com.abbastech.phonetracking-768b9299-01d1-43cf-b735-d89ae35eb2ae_128x128.png",
       "url": "https://cafebazaar.ir/app/com.abbastech.phonetracking"
+    },
+    {
+      "id": 4,
+      "name": "کانال تلگرام",
+      "description": "آموزش گوشی سامسونگ و شیائومی ، کامپیوتر ، هوش مصنوعی ، امنیت مجازی",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXPOUf7LgaD4aoxl8tr2yFMBGrydnnaeoNB2QyVYbVxg&s=10",
+      "url": "https://t.me/AbbasTech10"
     }
   ]
 }
