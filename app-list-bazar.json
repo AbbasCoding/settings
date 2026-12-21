@@ -2,10 +2,31 @@
   "apps": [
     {
       "id": 1,
-      "name": "آموزش ردیابی موبایل درنقشه",
-      "description": "‏‏‏با یادگیری ترفندها، امنیت دستگاه خود را به بالاترین سطح برسانید.",
+      "name": "آنتی هک - ضد هک",
+      "description": "اگر نگران هک شدن گوشی یا حساب‌های کاربری خود هستید، این برنامه برای شماست.",
+      "image": "https://s.cafebazaar.ir/images/icons/com.ainthack.abbastech-f442513d-7416-4e96-9b41-4463027ded6a_128x128.png",
+      "url": "https://cafebazaar.ir/app/com.ainthack.abbastech"
+    },
+    {
+      "id": 2,
+      "name": "آموزش ردیابی موبایل روی نقشه",
+      "description": "موقعیت‌یابی، ردیابی با سیم‌کارت، تلگرام، واتساپ، اینستاگرام، آیفون و حالت آفلاین و بدون اینترنت.",
       "image": "https://s.cafebazaar.ir/images/icons/com.abbastech.phonetracking-768b9299-01d1-43cf-b735-d89ae35eb2ae_128x128.png",
       "url": "https://cafebazaar.ir/app/com.abbastech.phonetracking"
+    },
+    {
+      "id": 3,
+      "name": "چیسموجی | حدس کلمه با ایموجی",
+      "description": "آماده‌ای قدرت حدس و هوش خودت رو به چالش بکشی؟",
+      "image": "https://s.cafebazaar.ir/images/icons/com.chismoji-fc934757-164a-4281-a491-1de5de29a51c_128x128.png",
+      "url": "https://cafebazaar.ir/app/com.chismoji"
+    },
+    {
+      "id": 4,
+      "name": "آموزش ترموکس پیشرفته",
+      "description": "آموزش کامل ترموکس، ترمینال، دستورات و...",
+      "image": "https://s.cafebazaar.ir/images/icons/com.termux.abbastech-8797fd8a-d5e8-46c0-b69a-4de7d18a915a_128x128.png",
+      "url": "https://cafebazaar.ir/app/com.termux.abbastech"
     }
   ]
 }
