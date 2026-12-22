@@ -1,0 +1,5 @@
+{
+  "unitIntervalMs": 1500,
+  "watchDurationSeconds": 60,
+  "maxGitHubRequestsPerDay": 2
+}
