@@ -1,4 +1,4 @@
 {
   "unitIntervalMs": 1000,
-  "watchDurationSeconds": 5
+  "watchDurationSeconds": 20
 }
